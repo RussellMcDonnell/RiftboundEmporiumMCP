@@ -1,0 +1,12 @@
+{
+  "github.copilot.chat.mcp.enabled": true,
+  "github.copilot.chat.mcp.servers": {
+    "riftbound-emporium": {
+      "command": "dotnet",
+      "args": ["run", "--project", "c:\\git\\RiftboundEmporiumMCP"],
+      "env": {
+        "INVENTORY_API_URL": "http://localhost:5000"
+      }
+    }
+  }
+}
